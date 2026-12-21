@@ -231,7 +231,7 @@ SymPy LaTeX      : x^{2} + \left(\left(-1\right)^{\frac{5}{6}} \cdot 5^{\frac{2}
 ## Release Notes
 
 **v3.3 — 2026-12-21**
-- Ported the ExponentialReducer heuristics as a deep reduction phase: coprime base reduction (`84^x*126^y` → `2^(y+2x)·3^(x+2y)·7^(x+y)`), cross-base exponent merging (`2^x*3^x` → `6^x`), perfect-power cancellation (`64^(x*2^(-1))` → `8^x`), and recursive in-exponent distribution (Grand Finale → `2`); hidden large-integer common factors now cancel exactly.
+- Ported the exponential reduction heuristics as a deep reduction phase: coprime base reduction (`84^x*126^y` → `2^(y+2x)·3^(x+2y)·7^(x+y)`), cross-base exponent merging (`2^x*3^x` → `6^x`), perfect-power cancellation (`64^(x*2^(-1))` → `8^x`), and recursive in-exponent distribution (Grand Finale → `2`); hidden large-integer common factors now cancel exactly.
 - Added `positive=(...)` symbol declarations and unambiguous compound-exponent rendering (`2^(x+y)` → `(2)^(x + y)`).
 - Benchmark: **26/26** ideal forms (v3.2: 13/26), 24/24 identities, 15/15 value checks, zero regressions — 100% backwards compatible. Ships `nl_benchmark.py` (Kaggle/Colab-ready, `--compare` mode).
 
